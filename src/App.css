@@ -1,0 +1,16 @@
+@keyframes fadeZoomIn {
+    from { opacity: 0; transform: scale(1.05); }
+    to   { opacity: 1; transform: scale(1); }
+}
+.hero-slika {
+    animation: fadeZoomIn 1.2s ease-out forwards;
+}
+
+@keyframes starSpin {
+    0%   { transform: rotate(0deg) scale(1); }
+    50%  { transform: rotate(180deg) scale(1.3); }
+    100% { transform: rotate(360deg) scale(1); }
+}
+.ikona-max {
+    animation: starSpin 2s ease-in-out infinite;
+}
